@@ -3,7 +3,7 @@
     "hullId": "silly_chudling",
     "hullSize": "DESTROYER",
     "style": "LOW_TECH",
-    "spriteName": "mods/Silly-Mod/graphics/ships/chudling.png",
+    "spriteName": "graphics/ships/chudling.png",
     "height": 256,
     "width": 256,
     "center": [

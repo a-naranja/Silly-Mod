@@ -5,9 +5,9 @@ import com.fs.starfarer.api.campaign.econ.MarketAPI;
 import com.fs.starfarer.api.ui.TooltipMakerAPI;
 import com.fs.starfarer.api.util.Misc;
 import second_in_command.SCData;
-import second_in_command.misc.SCExtensionsKt;
 import second_in_command.specs.SCAptitudeSection;
 import second_in_command.specs.SCBaseAptitudePlugin;
+import second_in_command.misc.*;
 
 import java.util.Objects;
 
@@ -16,7 +16,7 @@ public class silly_sc_commando extends SCBaseAptitudePlugin {
     public void addCodexDescription(TooltipMakerAPI tt){
         tt.addPara("This aptitude brings back the central focus on Cruisers, improving upon their strenghts alone or with backup",0f, Misc.getTextColor(),Misc.getHighlightColor());
         tt.addSpacer(10f);
-        SCExtensionsKt.addPara(tt, "Any tech tier can be used with the Commando aptitude and many other aptitudes complement it well");
+        tt.addPara("Any tech tier can be used with the Commando aptitude and many other aptitudes complement it well",0f, Misc.getTextColor(),Misc.getHighlightColor());
     }
     @Override
     public String getOriginSkillId() {

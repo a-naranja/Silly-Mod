@@ -43,6 +43,8 @@ public class WhimsyStarPlugin extends BaseModPlugin {
 		//asteroid attempt, again
 		system.addAsteroidBelt(star, 100, 4000, 200, 120, 210, Terrain.ASTEROID_BELT, "Silly Belt");
 		system.addRingBand(star, "misc", "rings_asteroids0", 256f, 0, Color.WHITE, 256f, 4000, 150f, null, null);
+
+
 		//make funni orbiting things, comments disable fancy tags :thinking:
 		SectorEntityToken relay = system.addCustomEntity(
 				 "whimsy_relay", // id

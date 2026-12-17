@@ -14,16 +14,16 @@ public class sillyOnGIF extends BaseHullMod {
     int videoTextureId = projector.getCurrentTextureId(); // store this somewhere for later
 
     public void applyEffectsBeforeShipCreation(ShipAPI.HullSize hullSize, MutableShipStatsAPI stats, String id) {
-        projector.setCurrentTextureId(projector.getOriginalTextureId(), true);
+        //projector.setCurrentTextureId(projector.getOriginalTextureId(), true); DOESNT WORK? after upd
     }
 
     public void advanceInCombat(ShipAPI ship, float amount){
         super.advanceInCombat(ship, amount);
         if (ship.getSystem().isActive() && !run){
-            projector.setCurrentTextureId(videoTextureId, false);
+            //projector.setCurrentTextureId(videoTextureId, false); DOESNT WORK? after upd
             run = true;
         } else if (!ship.getSystem().isOn()&&run){
-            projector.setCurrentTextureId(projector.getOriginalTextureId(), true);
+            //projector.setCurrentTextureId(projector.getOriginalTextureId(), true); DOESNT WORK? after upd
             run = false;
         }
     }

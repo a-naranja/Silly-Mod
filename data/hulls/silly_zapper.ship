@@ -3,7 +3,7 @@
     "hullId": "silly_zapper",
     "hullSize": "FRIGATE",
     "style": "SILLY_TECH",
-    "spriteName": "mods/Silly-Mod/graphics/ships/station/sillyDrone.png",
+    "spriteName": "graphics/ships/station/sillyDrone.png",
     "height": 120,
     "width": 92,
     "center": [

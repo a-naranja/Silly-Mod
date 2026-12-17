@@ -3,7 +3,7 @@
     "hullId": "silly_bump",
     "hullSize": "FRIGATE",
     "style": "SILLY_TECH",
-    "spriteName": "mods/Silly-Mod/graphics/ships/station/sillyStationDef.png",
+    "spriteName": "graphics/ships/station/sillyStationDef.png",
     "height": 96,
     "width": 200,
     "center": [

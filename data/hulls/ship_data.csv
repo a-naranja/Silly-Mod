@@ -1,48 +1,49 @@
-name,id,designation,tech/manufacturer,system id,fleet pts,hitpoints,armor rating,max flux,8/6/5/4%,flux dissipation,ordnance points,fighter bays,max speed,acceleration,deceleration,max turn rate,turn acceleration,mass,shield type,defense id,shield arc,shield upkeep,shield efficiency,phase cost,phase upkeep,min crew,max crew,cargo,fuel,fuel/ly,range,max burn,base value,cr %/day,CR to deploy,peak CR sec,CR loss/sec,supplies/rec,supplies/mo,c/s,c/f,f/s,f/f,crew/s,crew/f,hints,tags,logistics n/a reason,codex variant id,rarity,breakProb,minPieces,maxPieces,travel drive,number
-#FIGTHERS,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Cargo Fighter,silly_cargo,,Silly,canister_flak,,1100,500,300,,30,0,,100,100,100,60,60,100,NONE,,0,0,0,,,10,10,,,,,,,,,,,,,,,,,,,,,,,,0,,,,130
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-#FRIGATES,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Burden,silly_burden,Phase Frigate,Silly,entropyamplifier,10,3000,600,2500,,350,45,,150,100,80,50,100,300,PHASE,phasecloak,90,,,0.08,0.1,6,12,15,30,1,30,10,40000,10,25,160,0.25,8,8,,,,,,,,"silly_bp, rare_bp, merc, ind",,,0.7,0.5,2,2,,241
-Mudskipper Mk.VII,silly_mudskipper7,Converted Transport,Silly,maneuveringjets,4,1000,150,750,,75,30,,90,80,50,45,60,200,NONE,,,,,,,5,100,70,40,1,40,9,3000,5,20,180,0.25,2,2,,,,,,,LINER,"silly_bp, rare_bp, merc, ind",,,1,0.5,2,2,,242
-Ap,silly_ap,Frigate,Silly,flarelauncher_active,6,1200,200,2000,,180,40,,120,130,110,80,120,200,OMNI,,180,0.3,0.8,,,10,20,40,20,1,20,10,31000,12,10,240,0.25,5,5,,,,,,,,"silly_bp, rare_bp, merc, ind",,,0.7,0.3,2,2,,243
-Grem-Mk1,silly_gremmk1,Phase Prototype,Silly Elite,flarelauncher_active,10,5000,1000,4000,,400,60,,125,90,70,60,100,800,PHASE,phasecloak,90,,,0.08,0.1,8,16,20,30,1,30,10,80000,10,10,980,0.25,8,8,,,,,,,SHIP_WITH_MODULES,"no_auto_penalty, codex_unlockable, no_dealer",,,0,0,1,1,,244
-,silly_gremmk1ModuleL,Carcass Module,Silly Elite,,1,3000,1000,4000,,400,0,,0,0,0,10,10,100,PHASE,phasecloak,90,0,0,0,0,0,0,0,0,1,0,,30000,1,,,,0,0,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",module_hull_bar_only,,,,1,2,3,,2444
-,silly_gremmk1ModuleR,Carcass Module,Silly Elite,,1,3000,1000,4000,,400,0,,0,0,0,10,10,100,PHASE,phasecloak,90,0,0,0,0,0,0,0,0,1,0,,30000,1,,,,0,0,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",module_hull_bar_only,,,,1,2,3,,2444
-Hell Hound,silly_hound,Combat Superfrigate,Silly,flarelauncher,6,2000,400,750,,100,38,,180,175,100,90,120,200,NONE,,0,0,0,,,30,80,150,60,3,20,10,15000,5,10,240,0.25,6,6,,,,,,,SHIP_WITH_MODULES,"base_bp, ind",,,,0.4,2,2,,245
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-#DESTROYERS,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Skong,silly_skong,Destroyer,Silly,maneuveringjets,10,5000,500,5000,,300,90,,100,70,50,40,70,450,OMNI,,200,0.4,0.8,,,61,100,100,60,2,30,9,56000,5,12,360,0.25,10,10,,,,,,,,"silly_bp, rare_bp",,,,0.5,2,3,,330
-Nitro,silly_nitro,Destroyer,Silly,maneuveringjets,5,3000,300,2500,,200,70,,180,200,60,100,100,500,OMNI,,90,0.6,1,,,40,50,20,60,2,30,11,20000,5,10,120,0.25,4,4,,,,,,,,"silly_bp, rare_bp,  ind, pirate_bp",,,,1,2,4,,331
-Jumper,silly_jumper,Destroyer,Silly Elite,sillyJump,10,5000,400,7000,,400,90,,110,80,60,50,50,400,FRONT,,200,0.4,0.8,,,52,60,60,60,2,30,10,80000,5,12,360,0.25,12,12,,,,,,,,"elite_silly_bp, codex_unlockable, merc, rare_bp",,,0.8,1,2,4,,332
-Chudling,silly_chudling,Destroyer,Silly,burndrive,10,6100,850,4000,,200,100,,80,80,20,30,20,500,FRONT,,160,0.4,1,,,65,90,80,80,3,27,9,51000,5,12,420,0.25,9,9,,,,,,,,"silly_bp, rare_bp, merc, ind",,,,0.5,2,3,,333
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-#CRUISERS,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Falalaf,silly_falalaf,Cruiser,Silly,maneuveringjets,14,7500,900,10000,,400,150,,60,40,30,15,20,1200,FRONT,,270,0.4,0.8,,,150,250,150,100,3,33,8,100000,3,12,480,0.25,20,20,,,,,,,,"silly_bp, rare_bp, merc, ind",,,0.9,0.5,2,3,,441
-Shortquest,silly_shortquest,Cruiser,Silly,maneuveringjets,20,10000,1100,10100,,600,160,,80,60,30,20,25,1500,OMNI,,160,0.6,1,,,220,310,140,120,4,30,8,130000,3,12,480,0.25,20,30,,,,,,,,"silly_bp, rare_bp, merc, ind",,,0.5,0.5,2,3,,442
-Silly Eagle,silly_eagle,Elite Cruiser,Silly Elite,maneuveringjets,20,10000,1300,13000,,800,160,,65,45,30,15,20,1300,OMNI,,160,0.4,0.8,,,160,260,150,100,3,33,8,160000,3,12,480,0.25,24,20,,,,,,,,"elite_silly_bp, codex_unlockable",,,0.2,0.5,2,3,,443
-Silly Arrow,silly_arrow,Elite Cruiser,Silly Elite,sillyArrowMissiles,20,9000,1100,9000,,700,140,,80,60,30,20,25,1000,OMNI,,160,0.4,0.9,,,170,210,120,100,3,33,8,150000,3,12,480,0.25,22,20,,,,,,,,"elite_silly_bp, codex_unlockable",,,0.2,0.5,2,3,,444
-Thingamajing,silly_thingamajing,Elite Cruiser,Silly Elite,sillyTemp,30,9000,1300,13000,,800,185,,70,50,30,15,20,1300,OMNI,,180,0.4,0.7,,,200,220,120,100,2,50,8,300000,3,18,520,0.3,30,30,,,,,,,,"elite_silly_bp, codex_unlockable",,,0.1,1,2,4,,445
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-#CAPITALS,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Silly Atlas,silly_atlas,Modified Superfreighter,Silly,damper,18,9000,750,8000,,350,220,6,30,8,4,4,2,4000,OMNI,,60,0.5,1,,,300,1000,200,400,10,40,7,150000,2,20,720,0.25,24,24,,,,,,,CARRIER,"silly_bp, rare_bp",,,0.3,0.7,2,4,,520
-Ziggurat-Mk1,silly_zigguratmk1,Battleship,Silly Unknown,silly_mote_control,35,30000,1200,15000,12500,500,300,,20,8,8,4,4,4000,PHASE,phasecloak,90,0,0,0.05,0.1,0,0,700,800,10,80,7,300000,5,10,,,50,50,,,,,,,SHIP_WITH_MODULES,"silly_zigg_bp, no_auto_penalty, codex_unlockable, no_dealer",,,0,0.4,2,4,,521
-,silly_ziggModTL,Vambrace Module,Silly Unknown,,1,15000,1200,0,2500,100,0,,0,0,0,10,10,300,PHASE,phasecloak,90,0,0,,,0,0,0,0,1,0,,500000,,1,,,0,0,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",module_hull_bar_only,,,,1,2,4,,2445
-,silly_ziggModTR,Vambrace Module,Silly Unknown,,1,15000,1200,0,2500,100,0,,0,0,0,10,10,300,PHASE,phasecloak,90,0,0,,,0,0,0,0,1,0,,500000,,1,,,0,0,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",module_hull_bar_only,,,,1,2,4,,2445
-,silly_ziggModBL,Vambrace Module,Silly Unknown,,1,15000,1200,0,2500,100,0,,0,0,0,10,10,300,PHASE,phasecloak,90,0,0,,,0,0,0,0,1,0,,500000,,1,,,0,0,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",module_hull_bar_only,,,,1,2,4,,2445
-,silly_ziggModBR,Vambrace Module,Silly Unknown,,1,15000,1200,0,2500,100,0,,0,0,0,10,10,300,PHASE,phasecloak,90,0,0,,,0,0,0,0,1,0,,500000,,1,,,0,0,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",module_hull_bar_only,,,,1,2,4,,2445
-Penance,silly_penance,Battlecruiser,Silly Elite,orion_device,22,11000,1000,16000,17500,800,313,,80,55,45,15,15,3000,OMNI,,90,0.2,1,,,300,400,200,300,10,30,8,300000,3,12,600,0.25,35,35,,,,,,,,"elite_silly_bp, codex_unlockable",,,,0.5,2,4,,2446
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-#STATIONS,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Silly Orbital Station,silly_station,Orbital Station,Silly,,100,40000,1600,1000,12500,100,0,,30,200,200,7,2,5000,NONE,,0,0,0,,,0,0,0,0,1,0,0,500000,10,10,,,50,50,,,,,,,"STATION, UNBOARDABLE",codex_unlockable,,,,0,,,,2005.1
-,bigMod,Corner Module,Silly,forgevats_station,1,30000,1200,25000,2500,1000,900,,0,0,0,10,10,3500,NONE,,0,0,0,,,0,0,0,0,1,0,,500000,,1,,,0,0,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",,,,,1,2,4,,2080
-,diagMod,Experimental Support Module,Silly Elite,forgevats_station,1,20000,1000,15000,2500,800,900,,0,0,0,10,10,1500,PHASE,phasecloak,180,0,0,0.06,0.04,0,0,0,0,1,0,,500000,,1,,,0,0,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",,,,,1,2,4,,2081
-Silly Battlestation,silly_station2,Battlestation,Silly Elite,,200,80000,2000,1000,17500,100,0,,30,200,200,7,2,5000,NONE,,0,0,0,,,0,0,0,0,1,0,0,500000,10,10,,,75,50,,,,,,,"STATION, UNBOARDABLE",codex_unlockable,,,,0,,,,2005.2
-,diagMod2,Experimental Support Module,Silly Elite,forgevats_station,1,30000,1200,20000,2500,800,900,,0,0,0,10,10,2000,PHASE,phasecloak,180,0,0,0.05,0.04,0,0,0,0,1,0,,500000,,1,,,0,0,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",,,,,1,2,4,,2083
-,shieldMod,Protection Module,Silly Elite,fortressshield,1,10000,1000,15000,2500,1000,900,,0,0,0,10,10,1000,FRONT,,100,1,0.8,,,0,0,0,0,1,0,,500000,,1,,,0,0,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",,,,,1,2,4,,2084
-,silly_bump,Armour Module,Silly,,1,5000,1500,0,2500,100,0,,0,0,0,10,10,300,NONE,,0,0,0,,,0,0,0,0,1,0,,500000,,1,,,0,0,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",module_hull_bar_only,,,,1,2,3,,2085
-Zapper,silly_zapper,Drone,,,,1400,300,3000,3500,330,40,,280,400,300,60,90,220,OMNI,,330,0,0.7,,,0,0,,,,,,,,,,,,,,,,,,,"UNBOARDABLE, UNDER_PARENT",no_dealer,Not available (drone),,,0.4,2,2,,2086
-Silly Star Fortress,silly_station3,Star Fortress,Silly Elite,silly_stationDrones,400,160000,2400,1000,2500,100,0,,30,200,200,7,2,5000,NONE,,0,0,0,,,0,0,0,0,1,0,0,500000,10,10,,,100,50,,,,,,,"STATION, UNBOARDABLE",codex_unlockable,,,,0,,,,2005.3
+name,id,designation,tech/manufacturer,system id,fleet pts,hitpoints,armor rating,max flux,8/6/5/4%,flux dissipation,ordnance points,fighter bays,max speed,acceleration,deceleration,max turn rate,turn acceleration,mass,shield type,defense id,shield arc,shield upkeep,shield efficiency,phase cost,phase upkeep,min crew,max crew,cargo,fuel,fuel/ly,range,max burn,base value,parts/dmod,cr %/day,CR to deploy,peak CR sec,CR loss/sec,supplies/rec,supplies/mo,salary,salMult,c/s,c/f,f/s,f/f,crew/s,crew/f,hints,tags,logistics n/a reason,codex variant id,rarity,breakProb,minPieces,maxPieces,travel drive,number,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+#FIGTHERS,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Cargo Fighter,silly_cargo,,Silly,canister_flak,,1100,500,300,,30,0,,100,100,100,60,60,100,NONE,,0,0,0,,,10,10,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,130,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+#FRIGATES,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Burden,silly_burden,Phase Frigate,Silly,entropyamplifier,10,3000,600,2500,,350,45,,150,100,80,50,100,300,PHASE,phasecloak,90,,,0.08,0.1,6,12,15,30,1,30,10,40000,,10,25,160,0.25,8,8,,1.5,,,,,,,,"silly_bp, rare_bp, merc, ind",,,0.7,0.5,2,2,,241,,,,,
+Mudskipper Mk.VII,silly_mudskipper7,Converted Transport,Silly,maneuveringjets,4,1000,150,750,,75,30,,90,80,50,45,60,200,NONE,,,,,,,5,100,70,40,1,40,9,3000,,5,20,180,0.25,2,2,,1.2,,,,,,,LINER,"silly_bp, rare_bp, merc, ind",,,1,0.5,2,2,,242,,,,,
+Ap,silly_ap,Frigate,Silly,flarelauncher_active,6,1200,200,2000,,180,40,,120,130,110,80,120,200,OMNI,,180,0.3,0.8,,,10,20,40,20,1,20,10,31000,,12,10,240,0.25,5,5,,,,,,,,,,"silly_bp, rare_bp, merc, ind",,,0.7,0.3,2,2,,243,,,,,
+Grem-Mk1,silly_gremmk1,Phase Prototype,Silly Elite,flarelauncher_active,10,5000,1000,4000,,400,60,,125,90,70,60,100,800,PHASE,phasecloak,90,,,0.08,0.1,8,16,20,30,1,30,10,80000,10,10,10,980,0.25,8,8,,1.5,,,,,,,SHIP_WITH_MODULES,"no_auto_penalty, codex_unlockable, no_dealer",,,0,0,1,1,,244,,,,,
+,silly_gremmk1ModuleL,Carcass Module,Silly Elite,,1,3000,1000,4000,,400,0,,0,0,0,10,10,100,PHASE,phasecloak,90,0,0,0,0,0,0,0,0,1,0,,30000,,1,,,,0,0,,,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",module_hull_bar_only,,,,1,2,3,,2444,,,,,
+,silly_gremmk1ModuleR,Carcass Module,Silly Elite,,1,3000,1000,4000,,400,0,,0,0,0,10,10,100,PHASE,phasecloak,90,0,0,0,0,0,0,0,0,1,0,,30000,,1,,,,0,0,,,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",module_hull_bar_only,,,,1,2,3,,2444,,,,,
+Hell Hound,silly_hound,Combat Superfrigate,Silly,flarelauncher,6,2000,400,750,,100,38,,180,175,100,90,120,200,NONE,,0,0,0,,,30,80,150,60,3,20,10,15000,,5,10,240,0.25,6,6,,,,,,,,,SHIP_WITH_MODULES,"base_bp, ind",,,,0.4,2,2,,245,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+#DESTROYERS,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Skong,silly_skong,Destroyer,Silly,maneuveringjets,10,5000,500,5000,,300,90,,100,70,50,40,70,450,OMNI,,200,0.4,0.8,,,61,100,100,60,2,30,9,56000,,5,12,360,0.25,10,10,,,,,,,,,,"silly_bp, rare_bp",,,,0.5,2,3,,330,,,,,
+Nitro,silly_nitro,Destroyer,Silly,maneuveringjets,5,3000,300,2500,,200,70,,180,200,60,100,100,500,OMNI,,90,0.6,1,,,40,50,20,60,2,30,11,20000,,5,10,120,0.25,4,4,,,,,,,,,,"silly_bp, rare_bp,  ind, pirate_bp",,,,1,2,4,,331,,,,,
+Jumper,silly_jumper,Destroyer,Silly Elite,sillyJump,10,5000,400,7000,,400,90,,110,80,60,50,50,400,FRONT,,200,0.4,0.8,,,52,60,60,60,2,30,10,80000,,5,12,360,0.25,12,12,,1.2,,,,,,,,"elite_silly_bp, codex_unlockable, merc, rare_bp",,,0.8,1,2,4,,332,,,,,
+Chudling,silly_chudling,Destroyer,Silly,burndrive,10,6100,850,4000,,200,100,,80,80,20,30,20,500,FRONT,,160,0.4,1,,,65,90,80,80,3,27,9,51000,,5,12,420,0.25,9,9,,,,,,,,,,"silly_bp, rare_bp, merc, ind",,,,0.5,2,3,,333,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+#CRUISERS,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Falalaf,silly_falalaf,Cruiser,Silly,maneuveringjets,14,7500,900,10000,,400,150,,60,40,30,15,20,1200,FRONT,,270,0.4,0.8,,,150,250,150,100,3,33,8,100000,,3,12,480,0.25,20,20,,,,,,,,,,"silly_bp, rare_bp, merc, ind",,,0.9,0.5,2,3,,441,,,,,
+Shortquest,silly_shortquest,Cruiser,Silly,maneuveringjets,20,10000,1100,10100,,600,160,,80,60,30,20,25,1500,OMNI,,160,0.6,1,,,220,310,140,120,4,30,8,130000,,3,12,480,0.25,20,30,,,,,,,,,,"silly_bp, rare_bp, merc, ind",,,0.5,0.5,2,3,,442,,,,,
+Silly Eagle,silly_eagle,Elite Cruiser,Silly Elite,maneuveringjets,20,10000,1300,13000,,800,160,,65,45,30,15,20,1300,OMNI,,160,0.4,0.8,,,160,260,150,100,3,33,8,160000,,3,12,480,0.25,24,20,,1.2,,,,,,,,"elite_silly_bp, codex_unlockable",,,0.2,0.5,2,3,,443,,,,,
+Silly Arrow,silly_arrow,Elite Cruiser,Silly Elite,sillyArrowMissiles,20,9000,1100,9000,,700,140,,80,60,30,20,25,1000,OMNI,,160,0.4,0.9,,,170,210,120,100,3,33,8,150000,,3,12,480,0.25,22,20,,1.2,,,,,,,,"elite_silly_bp, codex_unlockable",,,0.2,0.5,2,3,,444,,,,,
+Thingamajing,silly_thingamajing,Elite Cruiser,Silly Elite,sillyTemp,30,9000,1300,13000,,800,185,,70,50,30,15,20,1300,OMNI,,180,0.4,0.7,,,200,220,120,100,2,50,8,300000,10,3,18,520,0.3,30,30,,2,,,,,,,,"elite_silly_bp, codex_unlockable",,,0.1,1,2,4,,445,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+#CAPITALS,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Silly Atlas,silly_atlas,Modified Superfreighter,Silly,damper,18,9000,750,8000,,350,220,6,30,8,4,4,2,4000,OMNI,,60,0.5,1,,,300,1000,200,400,10,40,7,150000,,2,20,720,0.25,24,24,,,,,,,,,CARRIER,"silly_bp, rare_bp",,,0.3,0.7,2,4,,520,,,,,
+Ziggurat-Mk1,silly_zigguratmk1,Battleship,Silly Unknown,silly_mote_control,35,30000,1200,15000,12500,500,300,,20,8,8,4,4,4000,PHASE,phasecloak,90,0,0,0.05,0.1,0,0,700,800,10,80,7,300000,50,5,10,,,50,50,,2,,,,,,,SHIP_WITH_MODULES,"silly_zigg_bp, no_auto_penalty, codex_unlockable, no_dealer",,,0,0.4,2,4,,521,,,,,
+,silly_ziggModTL,Vambrace Module,Silly Unknown,,1,15000,1200,0,2500,100,0,,0,0,0,10,10,300,PHASE,phasecloak,90,0,0,,,0,0,0,0,1,0,,500000,,,1,,,0,0,,,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",module_hull_bar_only,,,,1,2,4,,2445,,,,,
+,silly_ziggModTR,Vambrace Module,Silly Unknown,,1,15000,1200,0,2500,100,0,,0,0,0,10,10,300,PHASE,phasecloak,90,0,0,,,0,0,0,0,1,0,,500000,,,1,,,0,0,,,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",module_hull_bar_only,,,,1,2,4,,2445,,,,,
+,silly_ziggModBL,Vambrace Module,Silly Unknown,,1,15000,1200,0,2500,100,0,,0,0,0,10,10,300,PHASE,phasecloak,90,0,0,,,0,0,0,0,1,0,,500000,,,1,,,0,0,,,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",module_hull_bar_only,,,,1,2,4,,2445,,,,,
+,silly_ziggModBR,Vambrace Module,Silly Unknown,,1,15000,1200,0,2500,100,0,,0,0,0,10,10,300,PHASE,phasecloak,90,0,0,,,0,0,0,0,1,0,,500000,,,1,,,0,0,,,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",module_hull_bar_only,,,,1,2,4,,2445,,,,,
+Penance,silly_penance,Battlecruiser,Silly Elite,orion_device,22,11000,1000,16000,17500,800,313,,80,55,45,15,15,3000,OMNI,,90,0.2,1,,,300,400,200,300,10,30,8,300000,,3,12,600,0.25,35,35,,1.1,,,,,,,,"elite_silly_bp, codex_unlockable",,,,0.5,2,4,,2446,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+#STATIONS,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Silly Orbital Station,silly_station,Orbital Station,Silly,,100,40000,1600,1000,12500,100,0,,30,200,200,7,2,5000,NONE,,0,0,0,,,0,0,0,0,1,0,0,500000,,10,10,,,50,50,,,,,,,,,"STATION, UNBOARDABLE",codex_unlockable,,,,0,,,,2005.1,,,,,
+,bigMod,Corner Module,Silly,forgevats_station,1,30000,1200,25000,2500,1000,900,,0,0,0,10,10,3500,NONE,,0,0,0,,,0,0,0,0,1,0,,500000,,,1,,,0,0,,,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",,,,,1,2,4,,2080,,,,,
+,diagMod,Experimental Support Module,Silly Elite,forgevats_station,1,20000,1000,15000,2500,800,900,,0,0,0,10,10,1500,PHASE,phasecloak,180,0,0,0.06,0.04,0,0,0,0,1,0,,500000,,,1,,,0,0,,,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",,,,,1,2,4,,2081,,,,,
+Silly Battlestation,silly_station2,Battlestation,Silly Elite,,200,80000,2000,1000,17500,100,0,,30,200,200,7,2,5000,NONE,,0,0,0,,,0,0,0,0,1,0,0,500000,,10,10,,,75,50,,,,,,,,,"STATION, UNBOARDABLE",codex_unlockable,,,,0,,,,2005.2,,,,,
+,diagMod2,Experimental Support Module,Silly Elite,forgevats_station,1,30000,1200,20000,2500,800,900,,0,0,0,10,10,2000,PHASE,phasecloak,180,0,0,0.05,0.04,0,0,0,0,1,0,,500000,,,1,,,0,0,,,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",,,,,1,2,4,,2083,,,,,
+,shieldMod,Protection Module,Silly Elite,fortressshield,1,10000,1000,15000,2500,1000,900,,0,0,0,10,10,1000,FRONT,,100,1,0.8,,,0,0,0,0,1,0,,500000,,,1,,,0,0,,,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",,,,,1,2,4,,2084,,,,,
+,silly_bump,Armour Module,Silly,,1,5000,1500,0,2500,100,0,,0,0,0,10,10,300,NONE,,0,0,0,,,0,0,0,0,1,0,,500000,,,1,,,0,0,,,,,,,,,"UNBOARDABLE, HIDE_IN_CODEX, MODULE",module_hull_bar_only,,,,1,2,3,,2085,,,,,
+Zapper,silly_zapper,Drone,,,,1400,300,3000,3500,330,40,,280,400,300,60,90,220,OMNI,,330,0,0.7,,,0,0,,,,,,,,,,,,,,,,,,,,,,"UNBOARDABLE, UNDER_PARENT",no_dealer,Not available (drone),,,0.4,2,2,,2086,,,,,
+Silly Star Fortress,silly_station3,Star Fortress,Silly Elite,silly_stationDrones,400,160000,2400,1000,2500,100,0,,30,200,200,7,2,5000,NONE,,0,0,0,,,0,0,0,0,1,0,0,500000,,10,10,,,100,50,,,,,,,,,"STATION, UNBOARDABLE",codex_unlockable,,,,0,,,,2005.3,,,,,
