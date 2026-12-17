@@ -3,7 +3,7 @@
   "name": "Silly-Mod",
   "author": "Orange",
   "utility": false,
-  "version": { "major": '0', "minor": '6', "patch": '0' },
+  "version": { "major": '0', "minor": '6', "patch": '1' },
   "description": "Silly ships, Doohickey corp, some extras",
   "gameVersion": "0.98.5a",
   "jars": [ "jars/Silly Mod.jar" ],
